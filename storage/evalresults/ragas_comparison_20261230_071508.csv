@@ -1,5 +1,0 @@
-metric,vector,hybrid,delta_hybrid_minus_vector
-faithfulness,0.9792,0.8846,-0.0946
-answer_relevancy,0.9161,0.944,0.0279
-context_precision,1.0,1.0,0.0
-context_recall,0.9643,1.0,0.0357
