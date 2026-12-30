@@ -1,0 +1,10 @@
+[project]
+name = "askora"
+version = "1.0.0"
+description = "Askora — a grounded enterprise knowledge assistant built with Streamlit, Google Gemini, and RAG."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
